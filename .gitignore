@@ -98,3 +98,13 @@ iOSInjectionProject/
 /tmp/swiftcut-daemon.log
 /tmp/swiftcut-daemon.error.log
 
+# Build artifacts
+.build/
+*.app
+*.xcodeproj
+*.xcworkspace
+
+# User-specific files
+*.swiftpm
+xcuserdata/
+
