@@ -1,0 +1,19 @@
+{
+  "hotkeys": [
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440000",
+      "keys": "alt-h",
+      "command": "echo 'Hello from Swiftcut'",
+      "block": false,
+      "category": "Examples"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440001",
+      "keys": "alt-j",
+      "command": "open -a Finder",
+      "block": false,
+      "category": "Examples"
+    }
+  ]
+}
+
